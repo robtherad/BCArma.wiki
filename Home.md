@@ -1,0 +1,1 @@
+This wiki is for the Bravo Company mission template.

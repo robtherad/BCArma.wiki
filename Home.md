@@ -1,1 +1,1 @@
-This wiki is for the Bravo Company mission template.
+This wiki is for the Bravo Company mission template. Use the links on the right to get more information. The wiki is laid out a bit better than the readme file.

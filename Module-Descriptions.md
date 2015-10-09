@@ -34,6 +34,9 @@ Runs locally and checks the unit type of the player to figure out which loadout 
 
 Runs locally and gets the name of the person that the player is looking at. Only displays that name if the two of them are on the same team.
 
+### radios
+
+The server generates two random numbers which are both between 30 and 83 and broadcasts them to all clients. Clients run a script which uses those random numbers to plan out a radio network for teams. Uses the F3 groupID's to determine which group a player is in.
 ---
 
 ## Non-Default Modules
@@ -48,7 +51,3 @@ If the player is on a predefined team the script will get the player's relative 
 Uses triggers placed in the editor to create sectors for players to capture. It keeps track of points earned by teams for holding these sectors and displays them to players through markers on the map as well as through hints at certain times. It can handle as many sectors as you want although with the way the script sleeps as it iterates I wouldn't recommend having more than 7-8 capture points or players will notice a considerable delay between capturing sectors and gaining points. 
 
 This script will activate a certain function in the `endconditions` script that will display the points that teams currently have whenever one of the conditions of that script is met. This way, since spectators cannot see markers, the admin can tell who is supposed to win if time runs out and the admin is dead.
-
-### spectator
-
-No clue why this is here but it's been here since I started messing with things. Will have to test and see what happens when it is removed.

@@ -74,3 +74,9 @@ This script gives feedback to all players when certain conditions are met that w
 To edit the settings for the part of the script that checks if players are alive or not, find the settings file at `f\endconditions\settings.sqf`. The header of the file should tell you everything you need to know about that.
 
 To edit the settings for the part of the script that checks if a time limit has been reached or not, open the description.ext file in the root of your mission's folder and look for `Class Params {` and then find `class mission_runtime {` within it. Adjust the `values[]`, `texts[]` and `default` fields to match what you want to use for your mission. Keep in mind that for Friday Night Fights we try to keep the time limit for missions at around 45 minutes not including safestart, slotting, or briefing time.
+
+# Finishing Up
+
+Head back into the editor and load up your mission. Now click the Save-As button and select Export to Multiplayer. The mission will be packed into a single .pbo file. Your multiplayer missions folder should be located in your Arma 3 folder and then MPMissions.
+
+Next, get in contact with Stardog and walk him through your mission. Once he's approved it and you've made sure everything is working properly, maybe we'll play it at Friday Night Fights!

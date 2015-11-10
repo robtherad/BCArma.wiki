@@ -1,6 +1,4 @@
-# Moving the Template to a Different Map
-
-First you'll need to download the template using the link above. Once it's done, drag the folder called `ADV_120[BC]MissionTemplate.Altis` into your Arma 3 mission folder. Your Arma 3 mission folder which should be a path similar to `C:\Users\Rob\Documents\Arma 3 - Other Profiles\robtherad\missions`. 
+# Choosing a Map
 
 If you want to make your mission on an island other than Altis you will need to change the island extension on the mission folder to match the island that you want to play on. To find any island's extension just load up that island in the editor and save a blank mission that uses that island. So, if I wanted to use the template to make a mission on United Sahrani I would change the name of the template mission to `ADV_120[BC]MissionTemplate.Sara_dbe1`. Then in the editor I would go to United Sahrani and I would be able to load up the template mission.
 

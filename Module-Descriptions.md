@@ -1,8 +1,19 @@
-# Module Descriptions
-A page describing how modules function.
-
 ## Default Modules
 Everything that is included by default in the template.
+
+### core
+
+##### killdisplay
+
+The server side portion of this script adds an event handler to every player. This eventhandler triggers the other part of the script which keeps track of who the player kills and who the player is killed by. When the player dies this information will be displayed in the chat in the bottom left.
+
+##### nametags
+
+Runs locally and gets the name of the person that the player is looking at. Only displays that name if the two of them are on the same team.
+
+##### rating
+
+This script makes sure a player's side never changes no matter what he does.
 
 ### endconditions
 
@@ -14,6 +25,8 @@ This script is a server side script that continuously loops to check if the cond
 * Time has run out.
 * Time has run out X minutes ago.
 
+There is also a client side portion to this script that waits until the player is a spectator and then displays a timer on the bottom right of the players screen indicating approximately how much time is left in the mission.
+
 ### gpsmarkers
 
 This script is a client side script that will generate markers for every group on the server. First it iterates through all groups and creates markers for each of them. Then it iterates through objects (which are intended to be vehicles) that are set in the arrays for each side (_westVehArray and _eastVehArray). If those arrays are empty then that part will be skipped. All markers that are created are invisible by default.
@@ -22,21 +35,14 @@ After a few seconds the main loop starts and continuously checks to see if the l
 
 If a unit with a marker attached to himself gets into a vehicle that has a marker, his groups marker will disappear and his group's title will be merged with the title of the vehicle. This keeps markers from being displayed on top of one another and makes it easy to tell where a group is and if they are in control of a vehicle.
 
-### killdisplay
-
-The server side portion of this script adds an event handler to every player. This eventhandler triggers the other part of the script which keeps track of who the player kills and who the player is killed by. When the player dies this information will be displayed in the chat in the bottom left.
-
 ### loadout
 
 Runs locally and checks the unit type of the player to figure out which loadout to give him. Loadouts remove all of a player's items and then give him new items.
 
-### nametag
-
-Runs locally and gets the name of the person that the player is looking at. Only displays that name if the two of them are on the same team.
-
 ### radios
 
-The server generates two random numbers which are both between 30 and 83 and broadcasts them to all clients. Clients run a script which uses those random numbers to plan out a radio network for teams. Uses the F3 groupID's to determine which group a player is in.
+The server generates two random numbers which are both between 30 and 80 and broadcasts them to all clients. Clients run a script which uses those random numbers to plan out a radio network for teams. Uses the F3 groupID's to determine which group a player is in.
+
 ---
 
 ## Non-Default Modules

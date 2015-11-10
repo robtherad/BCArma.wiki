@@ -10,7 +10,7 @@ This script has two parts. The first part is `server.sqf` which has the server r
 	
 The second part is `client.sqf` which actually places a player at the spot randomly selected by the server. The player's position relative to a marker called `placemark` will be saved and the player will be placed in the same position relative to the randomly selected marker and then set to face the same direction as that marker. Call this script on all clients in `init.sqf` or `initPlayerLocal.sqf` with the following command:
 
-	[] execVM "scripts\randomstart\server.sqf";
+	[] execVM "scripts\randomstart\client.sqf";
 	
 ##### Making it work in your mission
 

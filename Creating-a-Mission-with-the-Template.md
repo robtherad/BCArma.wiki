@@ -8,7 +8,9 @@ If you want to make your mission on an island other than Altis you will need to 
 
 ### AO Limit
 
-Find the [MISSION AREA TRIGGERS] and move them to where you want your mission to take place. These triggers will warn and then kill any players who attempt to leave their area. Adjust the size and shape of the triggers as needed. Make sure you create a marker that matches the edges of the trigger area so that players know the area where they are allowed to move.
+![AO Limit Trigger Location](http://i.imgur.com/Pqg3nB9.png)
+
+Find the AO limit triggers and move them to where you want your mission to take place. These triggers will warn and then kill any players who attempt to leave their area. Adjust the size and shape of the triggers as needed. Make sure you create a marker that matches the edges of the trigger area so that players know the area where they are allowed to move.
 
 
 ### Objective
@@ -26,6 +28,8 @@ The template comes with two teams, OPFOR and BLUFOR, that each have 60 players. 
 
 
 ### Setting + Description
+
+![Intel Button Location](http://i.imgur.com/zIOxDX5.png)
 
 Now you may want to change the time of day from the default value of noon. If you are planning on making a night mission, the default template date at 2000 hours should be a moonlit night where visibility shouldn't cause people to jack up their gamma setting. Feel free to adjust the weather parameters to whatever you want. Then once you are done, in the Description field provide a brief description of your mission as well as anything important that should be known at the slotting screen. Important things would be ratio of attackers to defenders, if certain slots are the only ones able to crew assets, etc. Keep in mind that the text will get cut off at a certain point so be as brief as you can while still relaying the message.
 

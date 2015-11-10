@@ -32,7 +32,7 @@ Now you may want to change the time of day from the default value of noon. If yo
 
 ### Saving
 
-Now that you've got your scenario pretty much set up in the editor go ahead and save your mission. Don't hit the 'Save As' button, just hit the 'Save' button. Once you've done that go back to your missions folder and rename the mission from `ADV_120[BC]MissionTemplate.Sara_dbe1` to something else. Use the same format that the template mission came in. `ADV` is for an adversarial mission. `_120` is the playercount. `[BC]` indicates that it is a Bravo Company mission. After that, just put whatever name you want for your mission. Try to make it something short but descriptive so that your future self can remember what the mission is from just the name in 2-3 months.
+Now that you've got your scenario pretty much set up in the editor go ahead and save your mission. Don't hit the 'Save As' button, just hit the 'Save' button. Once you've done that go back to your missions folder and rename the mission from `ADV_120[BC]MissionTemplate.Sara_dbe1` to something else. Use the same format that the template mission came in. `ADV` is for an adversarial mission. `_120` is the playercount. To find your max player count, add up all the slots in your mission except for the two journalists that come with the template. `[BC]` indicates that it is a Bravo Company mission. After that, just put whatever name you want for your mission. Don't include any spaces and try to make it something short but descriptive so that your future self can remember what the mission is from just the name in 2-3 months.
 
 
 # Script Configuration
@@ -44,6 +44,15 @@ The loadout script checks to see what class the player is in the editor and if t
 To keep compatibility with the map, gps, and radio parameters present at the slotting screen please only assign such things if the correct variable is set for that player's role. 0 means everybody gets one of those items, 1 means only Team Leaders and Squad Leaders get those items, 2 means only Squad Leaders get those items, and 3 means nobody gets those items. If you don't want to make it compatible with those parameters please remove them from your missions description.ext so there is no confusion. If you are just going to use the premade loadouts provided with the template you don't have to worry about any of this as it's already set up for you.
 
 To use the premade loadouts, open up the `Premade Loadouts` folder in the zip file you downloaded. Inside this folder are the names of the mods required for the loadouts within those folders. For example, if you use loadouts from the RHS folder the only required mod for those loadouts is going to be RHS. Find a loadout you want and then copy all the files to `f\loadout\units` in your mission's folder and overwrite the files that are currently in there. Then preview your mission to make sure the loadouts work properly. If you are previewing the mission in the editor don't freak out if the AI don't have the loadouts, the loadout script only works on players.
+
+### Description.ext
+
+This is a file in the root of your mission's folder that has some key information you will need to edit to personalize your mission. 
+
+On line 4 you will want to set `maxPlayers` equal to the maximum number of players your mission supports. Include the journalists in this count.
+On line 7 you may want to set `author` to your name.
+On line 8 you will want to set `onLoadName` to the name of your mission except this time spaces are allowed between words.
+On line 9 you will want to set `OnLoadMission` to a brief description of your mission.
 
 ### GPS Markers
 
